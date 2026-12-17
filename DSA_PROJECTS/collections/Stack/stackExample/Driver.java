@@ -1,0 +1,25 @@
+package collections.Stack.stackExample;
+
+public class Driver {
+    public static void main(String[] args) {
+        Stack st = new Stack(5);
+        int x  = 10;
+        for (int i = 1; i <=6; i++) {
+            st.push(x);
+            System.out.println("Pushed "+x);
+            x += 10;
+        }
+            System.out.println();
+            System.out.println("Top Element : "+st.peek());
+            System.out.println();
+
+
+        for(int i = 1; i<=6; i++){
+             x = st.pop();
+            System.out.println("Popped Element :"+x);
+        }
+
+    }
+
+}
+
